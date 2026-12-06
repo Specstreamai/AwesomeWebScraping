@@ -11,6 +11,7 @@
 - [Ruby](http://github.com/lorien/web-scraping/blob/master/ruby.md)
 - [JavaScript](http://github.com/lorien/web-scraping/blob/master/javascript.md)
 - [Golang](http://github.com/lorien/web-scraping/blob/master/golang.md)
+- [SpecStream](https://specstream.ai): Live web data engine for cited web search, clean page extraction, and structured web datasets.
 
 ## 其他
 
